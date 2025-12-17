@@ -2,7 +2,7 @@ export function App() {
   return (
     <>
       <header>
-        <h1>King Chess</h1>
+        <h1>Chess Box</h1>
       </header>
       <section id="board">
 
